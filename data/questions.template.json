@@ -1,0 +1,15 @@
+{
+  "instructions": "Copy this file to questions.json. Each question needs a unique id, four options, and a zero-based answer index. Keep only questions you have the right to use.",
+  "questions": [
+    {
+      "id": "tech-network-001",
+      "section": "Technical",
+      "subject": "Networks",
+      "difficulty": "Moderate",
+      "text": "Your question text here",
+      "options": ["Option A", "Option B", "Option C", "Option D"],
+      "answer": 0,
+      "figure": "assets/figures/your-diagram.png"
+    }
+  ]
+}

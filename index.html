@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IOCL ECE CBT Prep</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="figures.css" />
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#home"><i>◈</i> IOCL <span>CBT PREP</span></a><nav><a href="#library">Test library</a><a href="#analytics">Analytics</a></nav><button id="resetData" class="text-btn">Reset data</button><span class="candidate">Candidate&nbsp; <b>ECE</b></span></header>
+  <main id="app"></main>
+  <template id="homeView"><section class="hero"><div><p class="eyebrow">Electronics Engineering · CBT simulator</p><h1>Prepare with<br><em>purpose.</em></h1><p>Timed technical and non-technical sections, an exam-style palette, and insight that tells you exactly what to revise next.</p><div class="hero-actions"><button class="primary" data-route="library">Explore test series <span>→</span></button><button class="secondary" data-route="analytics">View analytics</button></div></div><div class="hero-orb"><span>IOCL</span><strong>CBT</strong><small>ECE PREP</small></div></section><section class="feature-grid"><article><div class="feature-icon">⌁</div><div><b>90 min</b><span>Technical section<br>GATE ECE aligned</span></div></article><article><div class="feature-icon">⌘</div><div><b>60 min</b><span>Non-technical section<br>IBPS PO prelims aligned</span></div></article><article><div class="feature-icon">◫</div><div><b>10</b><span>Full-length mocks<br>ready to configure</span></div></article></section><section class="notice"><strong>Built for focused preparation</strong><p>The included questions are original practice samples. Upload/convert your licensed technical PDF questions into <code>data/questions.json</code>; the question loader and a template are included.</p></section></template>
+  <template id="libraryView"><section class="page-head"><p class="eyebrow">Your test library</p><h1>Choose a practice mode</h1><p>All full mocks use the official-style sectional split: Technical (90 min), then Non-technical (60 min).</p></section><div class="tabs" id="libraryTabs"><button class="active" data-tab="full">Full mocks</button><button data-tab="subject">Subject tests</button><button data-tab="topic">Topic tests</button></div><section class="test-grid" id="testGrid"></section></template>
+  <template id="analyticsView"><section class="page-head"><p class="eyebrow">Performance centre</p><h1>Your analytics</h1><p>Results are stored in this browser. Complete a test to start building your profile.</p></section><section id="analyticsContent"></section></template>
+  <script src="app.js"></script>
+</body>
+</html>
